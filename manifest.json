@@ -1,8 +1,8 @@
 {
-  "coreVersion": 14301,
+  "coreVersion": 14302,
   "abiVersion": 1263747892,
-  "changelog": "EZI TH Core v14301",
+  "changelog": "Fix libil2cpp.so cross-namespace loader + Split APK support",
   "vaultUrl": "https://raw.githubusercontent.com/maxnams/ezith-ota/main/ks_vault_cloud.bin",
-  "sha256": "bee1a818377a728b7b70bd85937b794d73205834855275949229cf2f37201dc0",
-  "size": 463208
+  "sha256": "ead966d4d1d8b16bbe18eb0c7c2344cbcbd93a087a2b3221ac0e120e49f84aad",
+  "size": 465696
 }
